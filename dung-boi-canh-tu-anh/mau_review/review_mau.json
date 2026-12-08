@@ -1,0 +1,343 @@
+{
+ "tieu_de_tab": "Review tiệm len",
+ "tieu_de": "Tiệm len: đã có ngôi nhà ngoài + phòng trong, nhà 6,1/10 đạt, 92 326 tam giác, khăn thổ cẩm, HUD 9 góc, vật liệu mới bật/tắt so A/B",
+ "phu_de": "Cập nhật 08/12/2026 · map_moi/tiem_len · ngoại thất 3/3 vòng",
+ "cach_doc": "Cách đọc: dựng vật đơn trước từ tờ 8 góc, rồi thêm 12 vật bổ sung cho đồ phòng còn thiếu, cuối cùng ghép tất cả vào phòng. Xem 3D, so A/B, rồi nhắn chỗ cần sửa.",
+ "kpi": [
+  [
+   "Vật đơn đạt",
+   "4/5",
+   "ma-nơ-canh 5/10"
+  ],
+  [
+   "Vật bổ sung",
+   "12",
+   "~8 400 tam giác"
+  ],
+  [
+   "Phòng: khối · tam giác",
+   "1 024 · 30 932",
+   "dưới 100 000 · 0 xuyên sàn"
+  ],
+  [
+   "Phòng chấm mù",
+   "5 · 5",
+   "N1 · N2, vòng 3/3"
+  ],
+  [
+   "Ngôi nhà ngoài",
+   "6,1/10",
+   "8 góc, sau 3 vòng tự sửa"
+  ],
+  [
+   "Cả cảnh: khối · tam giác",
+   "1 542 · 92 326",
+   "dưới 100 000 · 0 xuyên sàn"
+  ]
+ ],
+ "thanh1": {
+  "tieu_de": "Điểm chấm mù từng vật đơn (/10, ngưỡng 6)",
+  "ds": [
+   [
+    "Kệ len 4×4",
+    8
+   ],
+   [
+    "Vại chàm vắt khăn",
+    7
+   ],
+   [
+    "Khung dệt có mái",
+    7
+   ],
+   [
+    "Xa quay sợi",
+    7
+   ],
+   [
+    "Ma-nơ-canh áo len",
+    5
+   ]
+  ]
+ },
+ "thanh2": {
+  "tieu_de": "Điểm chấm mù phòng qua 3 vòng sửa (N1 · N2)",
+  "ds": [
+   [
+    "Ban đầu",
+    "5 · 5",
+    5
+   ],
+   [
+    "Vòng 1",
+    "5 · 5,5",
+    5.25
+   ],
+   [
+    "Vòng 2",
+    "6 · 5",
+    5.5
+   ],
+   [
+    "Vòng 3",
+    "5 · 5",
+    5
+   ]
+  ]
+ },
+ "xem3d": {
+  "tieu_de": "Xem 3D cả phòng",
+  "cach_doc": "Một ngón để xoay, hai ngón để phóng. Bảng HUD có góc máy, độ mềm và ánh sáng; tắt nhóm \"Tran\" để nhìn từ trên xuống."
+ },
+ "vat_don": {
+  "tieu_de": "Vật đơn: A/B 8 góc",
+  "cach_doc": "Mỗi lưới có hàng A là ảnh gốc, hàng B là bản dựng cùng góc. Bấm vào ảnh để mở to.",
+  "anh": [
+   [
+    "artifact/anh/vai.webp",
+    "Vại chàm vắt khăn",
+    "7/10 · 3 326 tam giác"
+   ],
+   [
+    "artifact/anh/ke.webp",
+    "Kệ len 4×4",
+    "8/10 · 3 080 tam giác"
+   ],
+   [
+    "artifact/anh/kd.webp",
+    "Khung dệt có mái",
+    "7/10 · 3 040 tam giác"
+   ],
+   [
+    "artifact/anh/xa.webp",
+    "Xa quay sợi",
+    "7/10 · 1 868 tam giác"
+   ],
+   [
+    "artifact/anh/mnc.webp",
+    "Ma-nơ-canh áo len + khăn",
+    "5/10 · 2 872 tam giác"
+   ]
+  ]
+ },
+ "phong": {
+  "tieu_de": "Ngôi nhà, phòng và vật bổ sung",
+  "cach_doc": "N1 là góc iso nội thất, N2 là góc nhìn từ cửa. Phòng được nới ×1,5 để nhân vật đi lại, nên đồ thưa hơn ảnh. Khung dệt trong phòng là bản không mái.",
+  "anh": [
+   [
+    "artifact/anh/vat_lieu.webp",
+    "Vật liệu A/B: trái CŨ (màu trơn) · phải MỚI (texture vẽ bằng code theo vl: gỗ, đá, kim loại, nhựa, len đan). Trang 3D có nút \"Vật liệu: Mới / Cũ\" ở mục Độ mềm",
+    "chấm mù 7,17 vs 7,0 · chưa đạt +1"
+   ],
+   [
+    "artifact/anh/luoi_ngoai.webp",
+    "Ngôi nhà ngoài A/B: 8 góc K1–K8",
+    "6,1/10 · K5 7, còn lại 6"
+   ],
+   [
+    "artifact/anh/ngoai_can.webp",
+    "Khăn ban công: lưới C.Luoi + texture thổ cẩm vẽ bằng code + tua trong suốt (chấm 7/10)",
+    "08/12"
+   ],
+   [
+    "artifact/anh/phong.webp",
+    "Phòng A/B: N1 iso · N2 từ cửa",
+    "5 · 5 /10"
+   ],
+   [
+    "artifact/anh/bs_tong.webp",
+    "12 vật bổ sung: toàn cảnh",
+    "tự chấm 7/10"
+   ],
+   [
+    "artifact/anh/bs_chi_tiet.webp",
+    "12 vật bổ sung: chi tiết",
+    "12 món, mỗi món ≤ 1 150 tam giác"
+   ]
+  ]
+ },
+ "mon": [
+  [
+   "vai",
+   "Vại chàm vắt khăn",
+   "artifact/anh/vai.webp",
+   "Vật đơn · 7/10"
+  ],
+  [
+   "ke",
+   "Kệ len",
+   "artifact/anh/ke.webp",
+   "Vật đơn · 8/10"
+  ],
+  [
+   "kd",
+   "Khung cửi (khung dệt)",
+   "artifact/anh/kd.webp",
+   "Vật đơn · 7/10"
+  ],
+  [
+   "xa",
+   "Xa quay sợi",
+   "artifact/anh/xa.webp",
+   "Vật đơn · 7/10"
+  ],
+  [
+   "mnc",
+   "Ma-nơ-canh áo len",
+   "artifact/anh/mnc.webp",
+   "Vật đơn · 5/10"
+  ],
+  [
+   "Den",
+   "Đèn mây treo",
+   "artifact/anh/bs_Den.webp",
+   "Bổ sung"
+  ],
+  [
+   "BanCat",
+   "Bàn cắt + kéo",
+   "artifact/anh/bs_BanCat.webp",
+   "Bổ sung"
+  ],
+  [
+   "Bep",
+   "Bếp than",
+   "artifact/anh/bs_Bep.webp",
+   "Bổ sung"
+  ],
+  [
+   "Guong",
+   "Gương đứng",
+   "artifact/anh/bs_Guong.webp",
+   "Bổ sung"
+  ],
+  [
+   "Quay",
+   "Quầy",
+   "artifact/anh/bs_Quay.webp",
+   "Bổ sung"
+  ],
+  [
+   "Ghe",
+   "Ghế đẩu",
+   "artifact/anh/bs_Ghe.webp",
+   "Bổ sung"
+  ],
+  [
+   "GioLen",
+   "Giỏ len",
+   "artifact/anh/bs_GioLen.webp",
+   "Bổ sung"
+  ],
+  [
+   "GioMu",
+   "Giỏ mũ len",
+   "artifact/anh/bs_GioMu.webp",
+   "Bổ sung"
+  ],
+  [
+   "SaoKhan",
+   "Sào khăn",
+   "artifact/anh/bs_SaoKhan.webp",
+   "Bổ sung"
+  ],
+  [
+   "SaoSoi",
+   "Sào sợi",
+   "artifact/anh/bs_SaoSoi.webp",
+   "Bổ sung"
+  ],
+  [
+   "Tham",
+   "Thảm treo",
+   "artifact/anh/bs_Tham.webp",
+   "Bổ sung"
+  ],
+  [
+   "CuaSo",
+   "Cửa sổ",
+   "artifact/anh/bs_CuaSo.webp",
+   "Bổ sung"
+  ],
+  [
+   "phong",
+   "Cả phòng (N1, N2)",
+   "artifact/anh/phong.webp",
+   "Phòng · 5/10"
+  ],
+  [
+   "ngoai",
+   "Ngôi nhà ngoài (K1–K8)",
+   "artifact/anh/luoi_ngoai.webp",
+   "Ngoại thất · 6,1/10"
+  ]
+ ],
+ "khoa_luu": "tl_sua_v1",
+ "texture": {
+  "tieu_de": "Texture: vật liệu vẽ bằng code",
+  "cach_doc": "Mỗi ô là một texture vẽ bằng canvas ngay trên trang (lặp 2×2, nhân màu mẫu). Trong cảnh, ảnh xám nhân với màu từng khối và làm luôn độ nổi. Ảnh toàn cảnh khó thấy vì chi tiết nhỏ, nên bên dưới là 6 cặp ảnh cận CŨ (trái) / MỚI (phải). Ở thẻ 3D bấm nút \"Vật liệu: Mới / Cũ\" trong mục Độ mềm để tự so.",
+  "can": [
+   [
+    "artifact/anh/tex_can1.webp",
+    "ma-nơ-canh"
+   ],
+   [
+    "artifact/anh/tex_can2.webp",
+    "kệ len"
+   ],
+   [
+    "artifact/anh/tex_can3.webp",
+    "xa quay"
+   ],
+   [
+    "artifact/anh/tex_can4.webp",
+    "khung dệt"
+   ],
+   [
+    "artifact/anh/tex_can5.webp",
+    "sàn + bàn cắt"
+   ],
+   [
+    "artifact/anh/tex_can6.webp",
+    "vách gỗ ngoài nhà"
+   ]
+  ],
+  "ghi": {
+   "go": "380 khối",
+   "van_go": "250 khối, 136 giữ Poly Haven",
+   "da": "59 khối",
+   "kim_loai": "37 khối",
+   "nhua": "42 khối",
+   "dat": "3 khối",
+   "vai": "762 khối",
+   "tho_cam": "5 khăn",
+   "tua": "5 dải"
+  },
+  "ten": {
+   "go": "Gỗ (đồ gỗ)",
+   "van_go": "Ván gỗ (tường, sàn)",
+   "da": "Đá",
+   "kim_loai": "Kim loại",
+   "nhua": "Nhựa",
+   "dat": "Đất",
+   "vai": "Len đan",
+   "tho_cam": "Thổ cẩm (khăn ban công)",
+   "tua": "Tua khăn (trong suốt)"
+  }
+ },
+ "thieu": [
+  "Khăn ban công (08/12) dựng lại theo kiểu khăn sào trong phòng: tấm mỏng, sọc + hình thoi, tua, vắt qua tay vịn.",
+  "3 vòng tự sửa ngoại thất (08/12): 5,5 → 5,9 → 5,75 → 6,1/10. Đã làm: ván tầng trệt liền, cửa sổ hông, ống khói nâu, mái dốc ~36° ngói chồng mí, tuyết ~45%, ma-nơ-canh 1,2 lộ đầu, ván tầng 2 chồng mí. Còn: chấm viên lần này chê mái hơi dốc và tuyết là mảng tròn rời; cửa chính nhỏ sát mép phải; biển tròn gắn gượng, cần sắt nhô; khăn còn mảnh; nền đất chưa có tuyết.",
+  "Đã sửa theo góp ý 08/12: khăn nhỏ lại (rộng 3,2→2,3, dài ×0,68), đổi vật liệu sang vải (trước đó bị gán nhầm cỏ nên không làm mềm), thêm 4 nếp; ma-nơ-canh ×2,1→×1,5; xà mái 8 mặt; ván/gỗ/ngói/đá/vải dùng Poly Haven. Còn: nếp khăn nhìn thẳng chưa rõ, vân ngói và đá còn yếu, đầu ma-nơ-canh bị mái tủ che một phần.",
+  "Ngôi nhà ngoài 5,5/10 sau 3 vòng (5,5 → 5,1 → 5,4 → 5,5): tầng trệt thiếu ván gỗ nâu tối sọc đứng; tủ kính trưng bày và cửa gỗ chưa rõ ở K1, K2, K8; góc máy K2, K4, K6, K7, K8 còn lệch (cao hoặc xoay quá); ban công khăn nhỏ hơn ảnh; cửa sổ tầng trên chỉ là mảng tối.",
+  "Tỉ lệ đã cân lại: khung cửi 0,8→1,2, xa quay 0,8→0,95, ma-nơ-canh 1,0→1,1; agent ước khung cửi lệch ~10% so với ảnh, bàn sau nhỏ hơn ảnh ~20%.",
+  "Vật bổ sung: đèn mây, bàn cắt, bếp than, gương, quầy, ghế đẩu, giỏ len, giỏ mũ, sào khăn, sào sợi, thảm treo, cửa sổ (đã có, không thiếu).",
+  "Kệ len: N1 nhìn từ cạnh nên thành khối vàng, không thấy ô và màu len; N2 bị cắt mép phải (đổi để quầy lọt khung).",
+  "Màu cả phòng vẫn ám cam đồng nhất, thiếu tương phản nâu–kem như ảnh (một phần do ánh sáng bộ vẽ).",
+  "Đèn treo ở N1 nhìn như chóp vàng gần sàn; ở N2 nhỏ hơn ảnh.",
+  "Quầy ở N1 to và lệch ra sàn; sổ và giỏ mũ trên quầy khó thấy ở N2.",
+  "Ma-nơ-canh (vật đơn) 5/10: thân vuông, đuôi khăn ngược bên ở K3/K7.",
+  "Chưa chạy thử nhân vật đi qua lối vào (kiem_choi) và chưa chạy cổng cong_dat.py; lối vào 1,2 m mới chỉ kiểm bằng số."
+ ],
+ "cach_sua": "Nhắn trong chat tên vật hoặc góc (N1, N2, K1…K8) kèm chỗ sai, ví dụ \"N2: kệ len bị cắt mép\". Nền và trời do bộ vẽ cố định, không tính."
+}
