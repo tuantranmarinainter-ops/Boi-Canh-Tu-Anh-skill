@@ -1,0 +1,20 @@
+{
+  "phien_ban": 1,
+  "bac": {
+    "sac":  {"r": 0,     "seg": 0, "ghi": "chỉ dùng khi ghi đè hoặc mặt dính"},
+    "vat":  {"r": 0.025, "r_toi_da_ti_le": 0.15, "seg": 1, "ghi": "vát bắt sáng: mái, xà, cột, tường, biển"},
+    "gon":  {"r": 0.07,  "r_toi_da_ti_le": 0.25, "seg": 2, "ghi": "đồ gỗ nội thất"},
+    "mem":  {"r_ti_le": 0.40, "r_toi_da": 0.45, "seg": 3, "nho": {"duoi": 0.04, "seg": 1}, "ghi": "vải, len, gối, đồ ăn"},
+    "dap":  {"hinh": "dap", "ghi": "tuyết phủ, xem mục 6"}
+  },
+  "luat": [
+    {"bac": "dap", "ten": ["tuyet"], "tru_ten": ["Pho-chau-tuyet"], "tru_loai": ["nen", "xa"]},
+    {"bac": "mem", "ten": ["khan", "vai", "rem", "len", "cuon-len", "soi", "goi", "dem", "boc", "bao-tai", "tui", "banh", "do-an", "gau", "bong-"]},
+    {"bac": "mem", "vl": ["vai", "la"]},
+    {"bac": "gon", "ten": ["ban", "ke", "tu", "quay", "ghe", "ngan-keo", "canh-tu", "hop-"], "tien_to": ["Dao-cu-", "Phong-"], "vl": ["go", "van_go"]},
+    {"bac": "vat", "ten": ["mai", "ngoi", "don-tay", "xa", "cot", "ong-khoi", "khung", "tuong", "nep", "lan-can", "bac", "cua"]},
+    {"bac": "vat", "tien_to": ["Vo-", "Bien-", "Phong-tuong", "Phong-tran", "Phong-san"]}
+  ],
+  "mac_dinh": "vat",
+  "loai_bo_qua": ["nen", "xa"]
+}
