@@ -16,7 +16,7 @@ Claude điền review.json (mọi khoá đều tuỳ chọn):
 import argparse, json, pathlib, re, shutil, statistics, subprocess, sys
 
 DAY = pathlib.Path(__file__).resolve().parent
-KHUON = next(d / 'mau_review' / 'index.html' for d in (DAY, DAY.parent) if (d / 'mau_review').is_dir())   # nguon: tools/boi_canh/mau_review; ban cai: <skill>/mau_review
+KHUON = DAY.parent / 'mau_review' / 'index.html'
 TEN_VL = {'go': 'Gỗ (đồ gỗ)', 'van_go': 'Ván gỗ (tường, sàn)', 'da': 'Đá', 'kim_loai': 'Kim loại', 'nhua': 'Nhựa', 'dat': 'Đất',
           'vai': 'Len đan / vải', 'tho_cam': 'Thổ cẩm', 'tua': 'Tua (trong suốt)'}
 VL_CO = ['go', 'van_go', 'da', 'kim_loai', 'nhua', 'dat', 'vai']   # khớp bảng VLT trong xem_canh.py

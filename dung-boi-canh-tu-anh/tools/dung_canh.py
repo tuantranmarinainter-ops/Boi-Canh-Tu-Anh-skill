@@ -33,7 +33,7 @@ def _nap_bac():
 LOAI = ('nen', 'cung', 'vat', 'xa')
 # hệ của vòng theo trục: (u = hướng 0°, v = hướng 90°, n = trục); quay phải quanh n. Khớp vong() trong tools/hinh_chung/hinh.js.
 HE_VONG = {'x': ((0, 1, 0), (0, 0, 1), (1, 0, 0)), 'y': ((1, 0, 0), (0, 0, -1), (0, 1, 0)), 'z': ((1, 0, 0), (0, 1, 0), (0, 0, 1))}
-VL = ('go', 'van_go', 'kim_loai', 'gi', 'da', 'kinh', 'co', 'dat', 'nhua', 'neon', 'vai')
+VL = ('go', 'van_go', 'kim_loai', 'gi', 'da', 'kinh', 'co', 'dat', 'nhua', 'neon', 'vai')   # vai: vải, len, khăn (bảng bậc tự gán mem; Roblox Fabric)
 
 
 def _h(x):

@@ -17,3 +17,10 @@ Python 3.12 + `numpy opencv-python pillow scipy playwright` (trình duyệt Edge
 - `tham_chieu/`: tài liệu gốc `dungboicanh.md` và mẫu Lua.
 
 Một số đường dẫn (`tools/phim/`, `tools/buoc_timer.py`, three r187 cục bộ) trỏ về dự án gốc; dùng `--artifact` để lấy three từ CDN khi không có bản cục bộ.
+
+## Skill kèm: canh-sang-roblox-giu-bo (09/12/2026)
+Đưa cảnh three.js (canh.json của skill trên) sang Roblox Studio thành tài sản bền, giữ bo/lưới, không qua Blender.
+- Cài: chép `canh-sang-roblox-giu-bo/` vào `.claude/skills/`; chép `tools/` vào `tools/plugin_canh/` của dự án; chép `tools/DungCanh.plugin.lua` vào `%LOCALAPPDATA%\Roblox\Plugins\`.
+- Cần: Studio bật Beta Feature **CreateAssetAsync**; Python + Pillow + Playwright; Lune 0.11.1 để kiểm .rbxl.
+- Kiểm: `python -m pytest canh-sang-roblox-giu-bo/tools/test_gop_luoi.py -q`.
+- Kết quả đo: phòng 163 khối dựng ≈70 giây (tải song song 6 luồng), 7 ảnh nhờ nhuộm SurfaceAppearance.Color, chấm mù 7/10.
