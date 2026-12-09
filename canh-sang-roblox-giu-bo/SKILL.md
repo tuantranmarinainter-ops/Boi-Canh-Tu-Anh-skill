@@ -28,6 +28,7 @@ Mã nguồn: `tools/plugin_canh/` (xuat_mau.py, gop_luoi.py, DungCanh.plugin.lua
    - Ghép lưới, giao agent `cham-ab` (Sonnet) chấm mù thang 10 + liệt kê lỗi; gửi lưới bằng SendUserFile. Đạt khi ≥7/10.
 
 ## Bài học (đã đo, 09/12/2026)
+- **Ảnh tải bằng CreateAssetAsync đôi khi hiện xám (09/12, khăn len nhà TIEM_LEN):** asset Approved, đọc lại bằng EditableImage vẫn đúng điểm ảnh, lưới/UV đúng, nhưng khi vẽ lại ra xám xanh (~170,176,186); 5/12 ảnh khăn+tua dính. Gán lại cùng id không hết. Cách sửa: tải lại đúng file đó bằng `upload_image` (MCP) rồi gán `ColorMapContent` id mới → lên đúng màu. Kiểm: sau khi dựng, đo màu điểm ảnh tại tâm vật màu đậm (WorldToViewportPoint + chụp) so màu trung bình texture; lệch hẳn thì tải lại ảnh đó.
 - **Hộp sắc có `map` của three.js phải vào lưới gộp**, không thành Part: three.js tự sinh texture theo `vl` dù canh không khai `tex`; thành Part thì Roblox thay bằng WoodPlanks/Fabric → sàn nâu tím có ô gạch (5 → 7/10 sau khi sửa).
 - **Ánh sáng Studio mặc định tối hơn three.js**: Ambient ~120/112/104, OutdoorAmbient ~150/146/140, ShadowSoftness 0.6, ExposureCompensation 0.35, tắt DepthOfField.
 - Tải song song 6 luồng: phòng 12 phút → 69 giây, chưa gặp giới hạn tốc độ.
